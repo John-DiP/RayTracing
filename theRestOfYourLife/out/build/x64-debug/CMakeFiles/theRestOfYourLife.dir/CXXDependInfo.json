@@ -1,0 +1,27 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "MSVC",
+	"compiler-id" : "MSVC",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/JohnD/source/repos/Raytracing-Github/theRestOfYourLife/out/build/x64-debug",
+	"dir-cur-src" : "C:/Users/JohnD/source/repos/Raytracing-Github/theRestOfYourLife",
+	"dir-top-bld" : "C:/Users/JohnD/source/repos/Raytracing-Github/theRestOfYourLife/out/build/x64-debug",
+	"dir-top-src" : "C:/Users/JohnD/source/repos/Raytracing-Github/theRestOfYourLife",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/JohnD/source/repos/Raytracing-Github/theRestOfYourLife/out/build/x64-debug/CMakeFiles/theRestOfYourLife.dir",
+	"sources" : 
+	{
+		"CMakeFiles/theRestOfYourLife.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/JohnD/source/repos/Raytracing-Github/theRestOfYourLife/main.cpp"
+		}
+	}
+}
