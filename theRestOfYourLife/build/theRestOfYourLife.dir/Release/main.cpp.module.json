@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Release\\main.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

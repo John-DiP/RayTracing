@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\integrate_x_sq.obj",
+            "outputs": [
+                "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\build\\theRestOfYourLife.dir\\Debug\\vc145.pdb",
+                "theRestOfYourLife.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
