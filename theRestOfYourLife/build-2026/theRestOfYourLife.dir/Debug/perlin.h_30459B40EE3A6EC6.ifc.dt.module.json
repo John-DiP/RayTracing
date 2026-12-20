@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\perlin.h_30459B40EE3A6EC6.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\perlin.h_30459B40EE3A6EC6.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\perlin.h_30459B40EE3A6EC6.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\perlin.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\perlin.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\perlin.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

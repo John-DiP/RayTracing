@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\JohnD\source\repos\Raytracing-Github\theRestOfYourLife\build-2026\CMakeFiles\4422929b2e0ee5e23ac24ba04a1cbb97\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B005B01E-FEF4-326D-AE61-B522BAE2F073}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

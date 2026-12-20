@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\bvh.h_70551765183498FC.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\bvh.h_70551765183498FC.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\bvh.h_70551765183498FC.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\bvh.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\bvh.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\bvh.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

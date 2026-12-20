@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\camera.h_3B9CECA069ADE4B3.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\camera.h_3B9CECA069ADE4B3.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\camera.h_3B9CECA069ADE4B3.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\camera.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\camera.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\camera.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\hittable.h_5F811F25D862F9AF.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\hittable.h_5F811F25D862F9AF.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\hittable.h_5F811F25D862F9AF.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\hittable.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\hittable.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\hittable.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

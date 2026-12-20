@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\rtweekend.h_A107D08ED511B62F.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\rtweekend.h_A107D08ED511B62F.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\rtweekend.h_A107D08ED511B62F.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\rtweekend.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\rtweekend.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\rtweekend.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

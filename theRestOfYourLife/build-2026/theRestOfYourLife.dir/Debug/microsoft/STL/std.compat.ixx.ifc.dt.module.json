@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\microsoft\\STL\\std.compat.ixx.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\microsoft\\STL\\std.compat.ixx.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\microsoft\\STL\\std.compat.ixx.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\microsoft\\STL\\std.compat.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "std.compat",
+                    "source-path": "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\modules\\std.compat.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "std"
+                }
+            ]
+        }
+    ]
+}

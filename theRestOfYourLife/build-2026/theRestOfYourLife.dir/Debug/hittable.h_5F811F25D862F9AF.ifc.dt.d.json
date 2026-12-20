@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\hittable.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\aabb.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

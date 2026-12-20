@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\texture.h_A5E65AC4C69F09F.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\texture.h_A5E65AC4C69F09F.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\texture.h_A5E65AC4C69F09F.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\texture.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\texture.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\texture.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

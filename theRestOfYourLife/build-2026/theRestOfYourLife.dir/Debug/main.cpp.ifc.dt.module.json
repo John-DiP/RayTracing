@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\main.cpp.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\main.cpp.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\main.cpp.ifc.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

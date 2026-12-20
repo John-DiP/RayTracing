@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "theRestOfYourLife.dir\\Debug\\rtw_stb_image.h_E6F8B4F4F14A5801.ifc.dt.obj",
+            "outputs": [
+                "theRestOfYourLife.dir\\Debug\\rtw_stb_image.h_E6F8B4F4F14A5801.ifc.dt.module.json",
+                "theRestOfYourLife.dir\\Debug\\rtw_stb_image.h_E6F8B4F4F14A5801.ifc.dt.d.json",
+                "theRestOfYourLife.dir\\Debug\\rtw_stb_image.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\JohnD\\source\\repos\\Raytracing-Github\\theRestOfYourLife\\rtw_stb_image.h",
+                    "source-path": "c:\\users\\johnd\\source\\repos\\raytracing-github\\therestofyourlife\\rtw_stb_image.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
